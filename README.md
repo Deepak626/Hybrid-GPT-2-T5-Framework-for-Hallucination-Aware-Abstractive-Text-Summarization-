@@ -19,7 +19,6 @@
 - [Methodology](#methodology)
 - [Results](#results)
 - [Installation & Usage](#installation--usage)
-- [Project Structure](#project-structure)
 - [Evaluation Metrics](#evaluation-metrics)
 - [Limitations & Future Work](#limitations--future-work)
 - [References](#references)
@@ -266,51 +265,6 @@ test_data = dataset["test"]
 ```
 
 ---
-
-## Project Structure
-
-```
-hybrid-gpt2-t5-summarization/
-│
-├── data/
-│   ├── preprocess.py           # Text cleaning, tokenization, BPE encoding
-│   └── eda.py                  # Exploratory data analysis & visualizations
-│
-├── models/
-│   ├── t5_model.py             # T5 fine-tuning implementation
-│   ├── gpt2_model.py           # GPT-2 fine-tuning implementation
-│   ├── hybrid_model.py         # GPT-2+T5 hybrid pipeline
-│   ├── mistral7b.py            # Mistral-7B baseline
-│   ├── gemma2.py               # Gemma-2 baseline
-│   └── pegasus.py              # Pegasus baseline
-│
-├── evaluation/
-│   ├── rouge_eval.py           # ROUGE score computation
-│   ├── bleu_eval.py            # BLEU score computation
-│   ├── bertscore_eval.py       # BERTScore computation
-│   ├── hallucination_rate.py   # Hallucination rate metric
-│   └── fact_consistency.py     # Fact consistency metric
-│
-├── hallucination/
-│   ├── fact_checker.py         # External knowledge base verification
-│   ├── confidence_scoring.py   # Confidence-based filtering
-│   └── post_validation.py      # Post-generation extractive validation
-│
-├── notebooks/
-│   ├── EDA.ipynb               # Exploratory data analysis
-│   ├── Model_Training.ipynb    # Training & fine-tuning walkthrough
-│   └── Results_Analysis.ipynb  # Results visualization & comparison
-│
-├── results/
-│   ├── performance_table.csv   # All models' metric comparison
-│   └── figures/                # Training curves, EDA plots
-│
-├── requirements.txt
-├── train.py                    # Main training script
-├── evaluate.py                 # Evaluation script
-├── inference.py                # Run inference on new articles
-└── README.md
-```
 
 ---
 
